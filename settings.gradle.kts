@@ -87,6 +87,10 @@ include(
     ":app-thunderbird:benchmarks",
 )
 
+// Mavis Mail: opt-in offline tablet preview, without changing upstream variants.
+if (providers.gradleProperty("mavisMailPreview").orNull == "true") {
+    include(":app-mavis-preview")
+}
 include(":benchmarks")
 
 include(

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    >
+    <!-- Offline preview: do not inherit Internet or account-related permissions. -->
+    <uses-permission tools:node="removeAll" />
+    <uses-permission-sdk-23 tools:node="removeAll" />
+
+    <!-- Do not inherit inbox, OAuth, account-provider, or startup components. -->
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_mavis_mail_preview"
+        android:label="@string/mavis_mail_preview_app_name"
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        android:usesCleartextTraffic="false"
+        tools:node="replace"
+        >
+        <activity
+            android:name=".MavisMailPreviewActivity"
+            android:exported="true"
+            >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

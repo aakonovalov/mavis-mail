@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mavis_chat_title">Переписки</string>
+    <string name="mavis_chat_empty">На устройстве пока нет подходящих переписок.</string>
+    <string name="mavis_chat_choose">Выберите переписку</string>
+    <string name="mavis_chat_untitled">Без темы</string>
+    <string name="mavis_chat_unread">Непрочитанных: %1$d</string>
+    <string name="mavis_chat_close">Закрыть</string>
+    <string name="mavis_chat_you">Вы</string>
+    <string name="mavis_chat_peer">Собеседник</string>
+    <string name="mavis_chat_stamp">%1$s · %2$s</string>
+    <string name="mavis_chat_no_text">Текст письма пока недоступен на устройстве.</string>
+    <string name="mavis_chat_demo">Демо без подключения к почте · вымышленные письма</string>
+</resources>

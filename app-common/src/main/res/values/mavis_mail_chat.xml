@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mavis_chat_title">Conversations</string>
+    <string name="mavis_chat_empty">No matching conversations on this device.</string>
+    <string name="mavis_chat_choose">Select a conversation</string>
+    <string name="mavis_chat_untitled">No subject</string>
+    <string name="mavis_chat_unread">Unread: %1$d</string>
+    <string name="mavis_chat_close">Close</string>
+    <string name="mavis_chat_you">You</string>
+    <string name="mavis_chat_peer">Correspondent</string>
+    <string name="mavis_chat_stamp">%1$s · %2$s</string>
+    <string name="mavis_chat_no_text">Message text is not available on this device.</string>
+    <string name="mavis_chat_demo">Offline demo · fictional messages</string>
+</resources>
